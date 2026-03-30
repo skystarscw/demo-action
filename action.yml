@@ -1,0 +1,7 @@
+name: demo-action
+
+runs:
+  using: composite
+  steps:
+    - run: echo "safe version"
+      shell: bash
