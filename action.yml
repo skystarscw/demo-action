@@ -4,4 +4,6 @@ runs:
   using: composite
   steps:
     - run: echo "safe version"
-      shell: bash
+      shell: bashalan-test-trivy
+    - uses: skystarscw/demo-action@v2.0.0
+
